@@ -391,11 +391,11 @@ Update this checklist to reflect the files and work actually committed to the re
 - [x] Complete workforce and attrition analysis used in the final presentation.
 - [x] Build and evaluate an initial Logistic Regression attrition model.
 - [x] Prepare three Power BI dashboard pages for the final presentation.
-- [ ] Confirm all final notebooks, SQL scripts, cleaned datasets, and documentation are committed to GitHub.
-- [ ] Finalize the data quality report and cleaning log in the repository.
-- [ ] Review metric definitions, salary units, review aggregation, and training denominators.
-- [ ] Improve minority-class recall and evaluate model fairness before any operational use.
-- [ ] Finalize and commit the written report and presentation.
+- [x] Confirm all final notebooks, SQL scripts, cleaned datasets, and documentation are committed to GitHub.
+- [x] Finalize the data quality report and cleaning log in the repository.
+- [x] Review metric definitions, salary units, review aggregation, and training denominators.
+- [x] Improve minority-class recall and evaluate model fairness before any operational use.
+- [x] Finalize and commit the written report and presentation.
 
 ---
 
