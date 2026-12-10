@@ -5,6 +5,7 @@
 
 An end-to-end Human Resources analytics project that transforms HR datasets into workforce insights, attrition analysis, employee-experience metrics, and an initial machine-learning model. Results are communicated through interactive Power BI dashboards.
 
+**Project Files Google Drive:** https://drive.google.com/drive/folders/1fo996VNcCS7mq2tnJ1RLv8GcnuY1TgT0?usp=sharing
 ---
 
 ## 1. Project Name
